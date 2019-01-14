@@ -1,6 +1,3 @@
-need to communicate with, and monitor status of subsystems and spacecraft properties (temperature, deployment mechanisms, TT&C, power generation, payload).
-
-
 # ELECTRICAL
 ## Attitude determination and control (ADCS): 
 Attitude determined from gyroscope, magnetic field and solar sensor measurements, and is
