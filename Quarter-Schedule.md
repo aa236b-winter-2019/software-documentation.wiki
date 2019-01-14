@@ -7,5 +7,5 @@
 | 5 | Content | Content | Content | Content | Content |
 | 6 | Content | Content | Content | Content | Content |
 | 7 | Content | Content | Content | Content | Content |
-| 8 | Content | Content | Content | Content | Content |
-| 9 | Content | Content | **Final Due Date** | | |
+| 8 | Clean and Debug | Clean and Debug | Clean and Debug | Clean and Debug | Clean and Debug |
+| 9 | Clean and Debug | Clean and Debug | **Final Due Date** | | |
