@@ -8,4 +8,4 @@
 | 6 | Content | Content | Content | Content | Content |
 | 7 | Content | Content | Content | Content | Content |
 | 8 | Content | Content | Content | Content | Content |
-| 9 | Content | Content | Final Due Date | | |
+| 9 | Content | Content | **Final Due Date** | | |
