@@ -8,4 +8,4 @@
 | 6 | Content | Content | Content | Content | Content |
 | 7 | Content | Content | Content | Content | Content |
 | 8 | Clean and Debug | Clean and Debug | Clean and Debug | Clean and Debug | Clean and Debug |
-| 9 | Clean and Debug | Clean and Debug | **Final Due Date** | | |
+| 9 | Clean and Debug | Clean and Debug | **March 6th, Final Due Date** | | |
