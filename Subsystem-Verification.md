@@ -2,7 +2,7 @@
 1. The burn wire deployment will be verified by testing the full system in the lab.
 
 # Telemetry
-1. The telemetry system will be tested using a hardware in the loop simulation of the spacecraft under normal operating conditions. 
+1. The telemetry system will be tested using a hardware in the loop simulation of the spacecraft with simulated inputs.
 
 # Safe-Mode
 1. Safe-mode activation will be tested using a software simulation. 
