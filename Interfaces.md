@@ -1,28 +1,28 @@
 # ELECTRICAL and MECHANICAL
 ## Attitude determination and control (ADCS): 
 Attitude determined from gyroscope, magnetic field and solar sensor measurements, and is
-corrected by means of a set of magnetic torque coils.
-ADCS sensors
-• gyroscope
-• magnetometers
-• solar cells
-ADCS actuators
-• magnetic torque coils
+corrected using set of magnetic torque coils.
+### ADCS sensors
+* gyroscope
+* magnetometers
+* solar cells
+### ADCS actuators
+* magnetic torque coils
 
 ## Platform monitoring and control: 
 Sensor data (voltages, temperatures, orbit and attitude parameters) are measured periodically and their values checked for safe health. Monitoring data is sent to the ground station every minute by telemetry.
-• all sensor data
-• Antenna and radio 
+* all sensor data
+* Antenna and radio 
 
 ## Power control:
 Need to able to control power supply and activation of units for low power (safe) modes.
 
 ## Log book:
  To store telemetry, sensor and payload
-• memory storage unit
+* memory storage unit
 
 ## Deployment:
-•Burn wire circuit
+* Burn wire circuit
 
 # PAYLOAD
 Interface as listed in requirements v1 document "The payload interface with the motherboard shall include regulated power, a UART serial data connection between the single-board computer and the ARM microcontroller, and a master enable pin to that completely powers off the payload when pulled low."
