@@ -1,5 +1,5 @@
 # Payload Deployables
-1. 
+1. The burn wire will be verified in by testing the full burn wire system in the lab.
 
 # Telemetry
 1. 
