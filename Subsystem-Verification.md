@@ -5,7 +5,7 @@
 1. The telemetry system will be tested using a hardware in the loop simulation of the spacecraft under normal operating conditions. 
 
 # Safe-Mode
-1. Safe-mode activation will be tested using a hardware in the loop simulation in the lab. 
+1. Safe-mode activation will be tested using a software simulation. 
 
 # Attitude Determination and Control System
 1. The ADCS will be verified using an orbital simulator which will randomly generate noisy orbital data representing a tumbling spacecraft. A verified system shall estimate and control the simulated data according to the subsystem requirements.
