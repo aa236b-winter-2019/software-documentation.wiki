@@ -1,9 +1,9 @@
 
 | Week Number | Monday | Tuesday | Wednesday | Thursday | Friday |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2 | Assignment #2 Due | Content | Content | Content | Content |
-| 3 | Content | Content | Content | Content | Content |
-| 4 | Content | Content | Content | Content | Content |
+| 2 | Assignment #2 Due | Content | Complete orbital simulator | Content | Simulate noisy data and begin MEKF |
+| 3 | Content | Content | Content | Content | Complete MEKF |
+| 4 | Begin B-Dot Controller | Content | Content | Content | Complete B-Dot Controller |
 | 5 | Content | Content | Content | Content | Content |
 | 6 | Content | Content | Content | Content | Content |
 | 7 | Content | Content | Content | Content | Content |
