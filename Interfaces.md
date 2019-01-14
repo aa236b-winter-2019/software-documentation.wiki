@@ -21,7 +21,7 @@ Need to able to control power supply and activation of units for low power (safe
  To store telemetry, sensor and payload
 • memory storage unit
 
-## Deployment
+## Deployment:
 •Burn wire circuit
 
 # PAYLOAD
