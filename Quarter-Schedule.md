@@ -1,5 +1,5 @@
 
-| Week Number |Monday | Tuesday  | Wednesday | Thursday | Friday |
+| Week Number | Monday | Tuesday  | Wednesday | Thursday | Friday |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2 | Assignment #2 Due | Content | Content | Content | Content |
 | 3 | Content | Content | Content | Content | Content |
