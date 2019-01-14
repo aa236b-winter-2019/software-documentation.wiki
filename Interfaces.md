@@ -17,13 +17,14 @@ Sensor data (voltages, temperatures, orbit and attitude parameters) are measured
 ## Power control:
 Need to able to control power supply and activation of units for low power (safe) modes.
 
-## Log book:
+## Data storage:
  To store telemetry, sensor and payload
-* memory storage unit
+* data storage unit with read and write access
+
+
 
 ## Deployment:
-* Burn wire circuit
+* Burn wire circuit control
 
 # PAYLOAD
 Interface as listed in requirements v1 document "The payload interface with the motherboard shall include regulated power, a UART serial data connection between the single-board computer and the ARM microcontroller, and a master enable pin to that completely powers off the payload when pulled low."
-
