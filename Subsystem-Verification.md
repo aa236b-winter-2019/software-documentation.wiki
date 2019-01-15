@@ -1,7 +1,7 @@
 # Payload Deployables
 ## Components to Test
 1. Burn Wire: Deployment will be verified with software-only, followed by full hardware test.
-2. Watchdog Timer(?)
+2. Watchdog Timer
 3. SD Card Reader
 4. Radio
 5. IMU
