@@ -3,4 +3,5 @@
 
 
 # Blocking Items
-* Hardware development and selection
+* Hardware Selection and Development
+* Definition of mission-specific requirements
