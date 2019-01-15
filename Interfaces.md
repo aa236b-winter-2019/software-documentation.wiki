@@ -12,7 +12,6 @@ corrected using set of magnetic torque coils.
 ## Platform monitoring and control: 
 Sensor data (voltages, temperatures, orbit and attitude parameters) are measured periodically and their values checked for safe health. Monitoring data is sent to the ground station every minute by telemetry.
 * all sensor data
-* Antenna and radio 
 
 ## Power control:
 Need to able to control power supply and activation of units for low power (safe) modes.
@@ -21,12 +20,19 @@ Need to able to control power supply and activation of units for low power (safe
  To store telemetry, sensor and payload
 * data storage unit with read and write access
 
-
-
+## Antenna
+* Encoding scheme
+* 
 ## Deployment:
 * Burn wire circuit control
 
 # PAYLOAD
 ## CONOPS
 * To determine sequencing of events
+* Ground station access
+## Single board computer
+* Requirements for this item's software
+## Data generation
+## Watchdogs/Error corrections requirements
+
 Interface as listed in requirements v1 document "The payload interface with the motherboard shall include regulated power, a UART serial data connection between the single-board computer and the ARM microcontroller, and a master enable pin to that completely powers off the payload when pulled low."
