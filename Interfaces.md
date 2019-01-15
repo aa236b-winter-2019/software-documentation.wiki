@@ -34,4 +34,6 @@ Need to able to control power supply and activation of units for low power (safe
 * Encoding scheme
 ## Watchdogs/Error corrections requirements
 
+## GPS connection into compute module
+
 Interface as listed in requirements v1 document "The payload interface with the motherboard shall include regulated power, a UART serial data connection between the single-board computer and the ARM microcontroller, and a master enable pin to that completely powers off the payload when pulled low."
