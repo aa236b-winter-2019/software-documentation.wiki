@@ -4,4 +4,4 @@
 * ARM microcontroller
 
 # Facilities
-* Somewhere to test telemetry 
+* Lab64: Somewhere to test telemetry 
