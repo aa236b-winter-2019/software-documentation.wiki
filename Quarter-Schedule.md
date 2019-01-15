@@ -1,7 +1,7 @@
 
 | Week Number | Monday | Tuesday | Wednesday | Thursday | Friday |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2 | Assignment #2 Due | Research RTOSs| Complete orbital simulator | | Simulate noisy data and begin MEKF |
+| 2 | Assignment #2 Due | Research RTOSs| Complete orbital simulator | State transition diagram| Simulate noisy data and begin MEKF |
 | 3 | Pick RTOS | | Complete initial system layout| | Complete MEKF |
 | 4 | Begin B-Dot Controller | | | | Complete B-Dot Controller |
 | 5 | | | | | Finish software testing simulation |
