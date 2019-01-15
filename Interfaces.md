@@ -20,9 +20,6 @@ Need to able to control power supply and activation of units for low power (safe
  To store telemetry, sensor and payload
 * data storage unit with read and write access
 
-## Antenna
-* Encoding scheme
-* 
 ## Deployment:
 * Burn wire circuit control
 
