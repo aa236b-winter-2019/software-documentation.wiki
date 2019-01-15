@@ -6,6 +6,6 @@
 | 4 | Begin B-Dot Controller | | | | Complete B-Dot Controller |
 | 5 | | | | | Finish software testing simulation |
 | 6 | | | Electrical component testing | |  |
-| 7 | | | | | |
+| 7 | | | | | Hardware-in-the-loop testing |
 | 8 | Clean and Debug | Clean and Debug | Clean and Debug | Clean and Debug | Clean and Debug |
 | 9 | Clean and Debug | Clean and Debug | **March 6th, Final Due Date** | | |
