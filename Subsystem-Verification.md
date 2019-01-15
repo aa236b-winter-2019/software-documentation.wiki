@@ -17,3 +17,6 @@
 
 # Attitude Determination and Control System
 1. The ADCS will be verified using an orbital simulator which will randomly generate noisy orbital data representing a tumbling spacecraft. A verified system shall estimate and control the simulated data according to the subsystem requirements.
+
+# Day-in-the-Life Testing
+1. The correct sequence and timing of events, accounting for various contingencies, will be verified with hardware-in-the-loop testing. 
