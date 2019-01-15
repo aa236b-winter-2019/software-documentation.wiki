@@ -1,5 +1,13 @@
 # Payload Deployables
-1. The burn wire deployment will be verified by testing the full system in the lab.
+## Components to Test
+1. Burn Wire: Deployment will be verified with software-only, followed by full hardware test.
+2. Watchdog Timer(?)
+3. SD Card Reader:
+4. Radio
+5. IMU
+6. Battery Readings
+7. Sensors: Gyroscope
+8. Relays
 
 # Telemetry
 1. The telemetry system will be tested using a hardware in the loop simulation of the spacecraft with simulated inputs.
