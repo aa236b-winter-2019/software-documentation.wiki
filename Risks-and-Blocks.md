@@ -1,5 +1,5 @@
 # Major Risks
-* Short timeframe doesn't leave much time for debugging/testing
+* Short timeframe doesn't leave much room for debugging/testing
 
 
 # Blocking Items
