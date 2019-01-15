@@ -32,7 +32,9 @@ Need to able to control power supply and activation of units for low power (safe
 * Ground station access
 ## Single board computer
 * Requirements for this item's software
-## Data generation
+## SDR/Data generation
+* Data rate/format
+* Encoding scheme
 ## Watchdogs/Error corrections requirements
 
 Interface as listed in requirements v1 document "The payload interface with the motherboard shall include regulated power, a UART serial data connection between the single-board computer and the ARM microcontroller, and a master enable pin to that completely powers off the payload when pulled low."
