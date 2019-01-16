@@ -1,7 +1,11 @@
 # Hardware Needed
-* Dev boards
-* Electrical testing equipment
-* ARM microcontroller
+* Dev Boards - Adafruit Metro M4 Express
+* Breakout boards, but what kinds?
+* USB power supply from wall
+* IMUs
+* Magentorqueors
+* MicroUSB to USB-A cables (5x)
+* 
 
 # Facilities
 * Lab64: 
