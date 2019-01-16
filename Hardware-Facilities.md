@@ -5,6 +5,7 @@
 * IMUs
 * Magentorqueors
 * MicroUSB to USB-A cables (5x)
+* Sensor connection cables?
 * 
 
 # Facilities
