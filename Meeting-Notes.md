@@ -1,3 +1,4 @@
+# Meeting 1/15
 ### Questions:
 * Do all the simulations in python?
 * How many computers are actually there? ARM controller,  Module 3?
