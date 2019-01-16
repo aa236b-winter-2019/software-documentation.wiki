@@ -6,10 +6,11 @@
 * Definition of mission-specific requirements
 
 ## Electrical
-* Placement of sun sensors and possibly solar panels
+* Sensor specs
 * IMU selection
 * Number of computers
 * Specifications of magnetorquer
 
 ## Mechanical
 * Mass and moments of spacecraft
+* Placement of sun sensors and possibly solar panels
