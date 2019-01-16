@@ -14,3 +14,4 @@
 
 # Shopping Cart
 [IMU](https://www.digikey.com/product-detail/en/stmicroelectronics/LSM9DS1TR/497-14946-2-ND/4988083)
+[USB Ca](https://www.digikey.com/product-detail/en/stewart-connector/SC-2AMK003F/380-1431-ND/8544577)
