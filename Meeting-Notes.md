@@ -22,19 +22,20 @@
 * Lab64 access for everyone
 
 # Meeting 2/15
-###CONops diagram:
+
+### CONops diagram:
 Wake up every min – do stuff pack info into beacon pack do commands from ground- sleep
 Early op same
 No green part
 deployment(Early op)- – standby ( has check on gyro)- check threshold - detumble mode
 -	(Don’t do anything else while payloads on)
-###Aim:
+### Aim:
  From uplink – could be a schedule- Turn on talk and get data back from payload
 Maybe sent payload data with beacon
 Transmit fo ~15 min ~ground pass time
 After that save it  till next time – microcontroller has to do it (save in flash?)
 Payload ecordings: gps data from tags- but what exactly? Talk to payload people
-###To do:
+### To do:
 bdot sim – with realist numbers ( nnominal ISS orbit)
 State machine – keeps track of time , listens for uplinks
 Block diagram of all code  bits and psedo code 
@@ -44,7 +45,7 @@ Specs on coil
 Mass properties – cube of 1kg
 Separate repos for doc, sim and actual code
 
-###Next week:
+### Next week:
 Attitude- quaternion, pos- km , normalize everything by orb radius and time period; try to keep everything in same order magnitude
 Python -Orb and attitude sim
 IGRF – plot of b vec 
