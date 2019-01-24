@@ -54,7 +54,7 @@ Torque coils will probably have just on/off control , not continuous
 Subteam meet every thu 4:30
 
 # Meeting 1/22
-## Questions for Prof. Manchester:
+### Questions for Prof. Manchester:
 * Does payload output downlink request?
 * Order of detumble and antenna deployment
 * Placement of health beacon in diagram
