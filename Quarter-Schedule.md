@@ -3,7 +3,7 @@
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | 2 | Assignment #2 Due | Meet and further divide up work| Begin orbital simulator | State transition diagram| Complete orbital simulator |
 | 3 | Begin B-Dot Controller | | Complete initial system layout | | Complete B-Dot Controller |
-| 4 | | | Complete EarlyMissionOperations.py, Standby.py | | |
+| 4 | | | Complete EarlyMissionOperations.py, Standby.py | | Complete ADCS.py, PayloadOperations.py |
 | 5 | | | Finish software testing simulation | |  |
 | 6 | | | Electrical component testing (Functional Test) | |  |
 | 7 | | | Hardware-in-the-loop testing (Functional Test) | | |
