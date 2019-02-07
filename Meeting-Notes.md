@@ -75,3 +75,4 @@ Subteam meet every thu 4:30
 ### Questions
 * How to interact with our microcontrollers for simulation? How do we feed it fake data?
 * Do we need a not permanent breadboard? Or should we just start soldering? 
+* What is the CircuitPython version of numpy that Zac mentioned?
