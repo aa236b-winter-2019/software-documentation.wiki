@@ -61,3 +61,15 @@ Subteam meet every thu 4:30
 ** before or after detumble?
 
 
+# Meeting 2/6
+## Attendees Cameron, Kevin
+### Topics
+* Debugged ADCS.py
+* Found multiple errors in OE2ECI that were fixed
+* Verified against Kevin's 279a code
+* Need to verify whole orbit propagator 
+
+# Meeting 2/7 - Weekly meeting w/ Zac
+## Attendees
+### Topics
+* Questions
