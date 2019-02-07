@@ -63,7 +63,7 @@ Subteam meet every thu 4:30
 
 # Meeting 2/6
 ## Attendees Cameron, Kevin
-### Topics
+## Topics
 * Debugged ADCS.py
 * Found multiple errors in OE2ECI that were fixed
 * Verified against Kevin's 279a code
@@ -71,5 +71,7 @@ Subteam meet every thu 4:30
 
 # Meeting 2/7 - Weekly meeting w/ Zac
 ## Attendees
-### Topics
-* Questions
+## Topics
+### Questions
+* How to interact with our microcontrollers for simulation? How do we feed it fake data?
+* Do we need a not permanent breadboard? Or should we just start soldering? 
