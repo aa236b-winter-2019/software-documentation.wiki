@@ -70,10 +70,16 @@ Subteam meet every thu 4:30
 * Need to verify whole orbit propagator 
 
 # Meeting 2/7 - Weekly meeting w/ Zac
-## Attendees
+## Attendees - Rory, Kevin, Neethu, Cameron
 ## Topics
 ### Questions
 * How to interact with our microcontrollers for simulation? How do we feed it fake data?
 * Do we need a not permanent breadboard? Or should we just start soldering? 
 * What is the CircuitPython version of numpy that Zac mentioned?
 * Do we have a non-permanent breadboard and/or jumper wires?
+
+### Discussion
+* Can use velato to check OE2ECI? 
+* Invert J matrix outside of HST dynamics call and pass it in
+* Need to get plot of magnetic field in body frame
+* Use pyserial to connect with Arduino board and fake the sensor data
