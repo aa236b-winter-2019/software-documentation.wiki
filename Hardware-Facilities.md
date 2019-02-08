@@ -10,6 +10,7 @@
 # Actual Hardware
 * [9-DOF IMU](https://learn.adafruit.com/adafruit-lsm9ds1-accelerometer-plus-gyro-plus-magnetometer-9-dof-breakout/overview)
 * [Microcontroller](https://learn.adafruit.com/adafruit-feather-m4-express-atsamd51)
+* [FRAM Memory](https://learn.adafruit.com/adafruit-spi-fram-breakout) 8 Kbytes storage
 
 # Facilities
 * Lab64: 
