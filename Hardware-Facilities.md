@@ -16,6 +16,10 @@
 * Lab64: 
 * Somewhere to test telemetry 
 
-# Shopping Cart
-*[IMU](https://www.digikey.com/product-detail/en/stmicroelectronics/LSM9DS1TR/497-14946-2-ND/4988083)
-*[USB](https://www.digikey.com/product-detail/en/stewart-connector/SC-2AMK003F/380-1431-ND/8544577)
+# Helpful Links
+* [CircuitPython State Machine Example](https://learn.adafruit.com/circuitpython-101-state-machines/using-classes)
+* [Advanced Serial for Mac](https://learn.adafruit.com/welcome-to-circuitpython/advanced-serial-console-on-mac-and-linux)
+* [Email Serial Example Project](https://learn.adafruit.com/arduino-lesson-17-email-sending-movement-detector/arduino-code)
+* [Arduino Serial Monitor](https://learn.adafruit.com/adafruit-arduino-lesson-5-the-serial-monitor)
+* [CircuitPython Serial Example 2](https://learn.adafruit.com/circuit-playground-express-serial-communications/circuitpython)
+* [Python State Machine Example](https://python-3-patterns-idioms-test.readthedocs.io/en/latest/StateMachine.html)
