@@ -23,3 +23,11 @@
 * [Arduino Serial Monitor](https://learn.adafruit.com/adafruit-arduino-lesson-5-the-serial-monitor)
 * [CircuitPython Serial Example 2](https://learn.adafruit.com/circuit-playground-express-serial-communications/circuitpython)
 * [Python State Machine Example](https://python-3-patterns-idioms-test.readthedocs.io/en/latest/StateMachine.html)
+
+## Hardware in the loop simulation
+* [Potential software fix for serial comms](https://github.com/adafruit/circuitpython/issues/1128)
+* [Github CircuitPython Issue describing this](https://github.com/adafruit/circuitpython/issues/231)
+* [Another issue request description](https://github.com/adafruit/circuitpython/issues/583)
+* [Example project showing this issue](https://github.com/AllwineDesigns/CircuitPythonSerialGlitchiness)
+* [Adafruit USB-Serial hardware solutions](https://learn.adafruit.com/circuit-playground-express-serial-communications)
+* [Fancier USB-serial cable](https://www.adafruit.com/product/70)
