@@ -93,3 +93,4 @@ Subteam meet every thu 4:30
 * Is our detumble power consumption correct? It seems low but we've rechecked math multiple times
 * Need better magnetorquer data from Electrical team
 * Double check all math with Zac
+* Will magnetometer/maqnetorquer interfere with each other? If so, how do you stage this to avoid inference?
