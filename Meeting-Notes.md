@@ -83,3 +83,13 @@ Subteam meet every thu 4:30
 * Invert J matrix outside of HST dynamics call and pass it in
 * Need to get plot of magnetic field in body frame
 * Use pyserial to connect with Arduino board and fake the sensor data
+
+
+# Meeting 3/4 - Monday class
+## Attendees
+## Topics
+### Questions
+* Looks like noise is +- 8 degree/s for this IMU. What should our detumble angular rate goal be?
+* Is our detumble power consumption correct? It seems low but we've rechecked math multiple times
+* Need better magnetorquer data from Electrical team
+* Double check all math with Zac
