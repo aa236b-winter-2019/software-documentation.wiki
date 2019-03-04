@@ -89,7 +89,6 @@ Subteam meet every thu 4:30
 ## Attendees
 ## Topics
 ### Questions
-* Looks like noise is +- 8 degree/s for this IMU. What should our detumble angular rate goal be?
 * Is our detumble power consumption correct? It seems low but we've rechecked math multiple times
 * Need better magnetorquer data from Electrical team
 * Double check all math with Zac
