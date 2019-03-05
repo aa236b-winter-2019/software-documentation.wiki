@@ -92,4 +92,6 @@ Subteam meet every thu 4:30
 * Is our detumble power consumption correct? It seems low but we've rechecked math multiple times
 * Double check all math with Zac
 * Will magnetometer/maqnetorquer interfere with each other? If so, how do you stage this to avoid inference?
+* need to add 100ms pause between magnetorquer & magnetometer
+* Add hysterisis to battery voltages & angles
 * Bang bang controller is showing detumbling in ~10 min. This feels too short
