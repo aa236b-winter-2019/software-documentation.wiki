@@ -2,7 +2,6 @@
 ### Introduction 
 ### Packages Used
 ### States
-### Main Loop 
 
 # Introduction
 This wiki page describes how the state machine works. It will detail the various states of the satellite and the necessary conditions for the flight software to switch modes. (To Be Continued)
@@ -30,7 +29,3 @@ This wiki page describes how the state machine works. It will detail the various
 * PayloadScheduleCheck
 * BatteryPayloadCheck
 * PayloadOn
-
-# Main Loop (To Be Completed)
-
-
