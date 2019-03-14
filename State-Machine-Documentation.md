@@ -13,7 +13,23 @@ This wiki page describes how the state machine works. It will detail the various
 
 # States (To Be Completed)
 
-
+* PandaSat - Initial State
+* Hold
+* DeployAntenna
+* TumbleCheck
+* Sleep
+* BatteryTumbleCheck
+* Detumble
+* BatteryBeaconCheck
+* Beacon
+* Listen
+* UplinkCheck
+* ProcessUplink
+* DownlinkCheck
+* Downlink
+* PayloadScheduleCheck
+* BatteryPayloadCheck
+* PayloadOn
 
 # Main Loop (To Be Completed)
 
