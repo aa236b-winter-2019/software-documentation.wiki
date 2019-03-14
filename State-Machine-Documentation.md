@@ -13,8 +13,9 @@ This wiki page describes how the state machine works. It will detail the various
 # States (To Be Completed)
 
 * Detumble
-  * The State Machine initializes in this state. The detumble state maintains for 60 seconds, and then switches into BatteryBeaconCheck.
+  * The State Machine initializes PandaSat in the Detumble state. This state turns on the magnetorquer for for 60 seconds, and then switches PandaSat into the BatteryBeaconCheck state.
 * BatteryBeaconCheck
+  * The BatteryBeaconCheck state shuts off the magnetorquer, and then compares the current battery voltage against a preset beaconing threshold. If the battery voltage exceeds the threshold, PandaSat is switched into the Beacon state. Otherwise, PandaSat is switched into the Sleep state.
 * Hold
 * DeployAntenna
 * TumbleCheck
