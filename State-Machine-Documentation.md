@@ -12,7 +12,6 @@ This wiki page describes how the state machine works. It will detail the various
 
 # States (To Be Completed)
 
-* PandaSat
 * Hold
 * DeployAntenna
 * TumbleCheck
