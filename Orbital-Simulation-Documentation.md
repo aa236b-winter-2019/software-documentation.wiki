@@ -7,7 +7,7 @@
 ### Plotting 
 
 # Introduction
-The software simulation takes a spacecraft in earth orbit, and simulates its position and attitude as it detumbles with a B dot controller. An ODE solver numerical integrates position and velocity in Earth Centered Inertial reference frame, body centered angular velocities![f4],![f5], and ![f6], and quaternions describing rotation from ECI to body centered. The Bdot controller uses magnetorquers to detumble the spacecraft to below 3 degrees per second. 
+The software simulation takes a spacecraft in earth orbit, and simulates its position and attitude as it detumbles with a B dot controller. An ODE solver numerical integrates position and velocity in Earth Centered Inertial reference frame, body centered angular velocities ![f4],![f5], and ![f6], and quaternions describing rotation from ECI to body centered. The B dot controller uses magnetorquers to detumble the spacecraft to below 3 degrees per second. The main python file where the simulation is run and plotted is <b.py>.
 
 # Packages Used
 
@@ -24,8 +24,9 @@ The software simulation takes a spacecraft in earth orbit, and simulates its pos
 * astropy
 * decimal
 
+# Initial Conditions
 
-
+The orbital initial conditions are described using classical orbital elements
 
 
 
