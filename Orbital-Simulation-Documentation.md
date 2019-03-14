@@ -7,7 +7,7 @@
 ### Plotting 
 
 # Introduction
-The software simulation takes a spacecraft in earth orbit with, and simulates its position and attitude with as it detumbles with a B dot controller. The initial orbital position is described with classical orbital elements, and velocity with ![f4],![f5], and ![f6].
+The software simulation takes a spacecraft in earth orbit, and simulates its position and attitude as it detumbles with a B dot controller. An ODE solver numerical integrates position and velocity in Earth Centered Inertial reference frame, body centered angular velocities![f4],![f5], and ![f6], and quaternions describing rotation from ECI to body centered.
 
 
 
