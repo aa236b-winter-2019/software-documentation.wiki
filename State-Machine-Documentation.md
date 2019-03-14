@@ -9,18 +9,7 @@ This wiki page describes how the state machine works. It will detail the various
 
 # Packages Used (To Be Updated)
 
-* numpy
-* matplotlib
-* pickle
-* scipy
-* julian
-* datetime
-* pdb
-* pyIGRF
-* pymap3d
-* navpy
-* astropy
-* decimal
+* math
 
 # States (To Be Completed)
 
