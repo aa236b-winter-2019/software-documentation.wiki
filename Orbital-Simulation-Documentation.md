@@ -1,4 +1,4 @@
-# Table of Contents 
+![](https://raw.githubusercontent.com/aa236b-winter-2019/software-documentation/master/Images/Screen%20Shot%202019-03-14%20at%2012.41.48%20PM.png)# Table of Contents 
 ### Introduction 
 ### Packages Used
 ### Initial Conditions
