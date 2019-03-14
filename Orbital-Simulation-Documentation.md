@@ -6,9 +6,5 @@
 ### ODE Function 
 ### Plotting 
 
-##### Table of Contents  
-[Headers](#headers)  
-[Emphasis](#emphasis)  
-...snip...    
-<a name="headers"/>
-## Headers
+# Introduction
+The software simulation takes a spacecraft in earth orbit with, and simulates its position and attitude with as it detumbles with a B dot controller. 
