@@ -4,7 +4,6 @@
 ### Initial Conditions
 ### Main Loop 
 ### Dynamics Function
-### ODE Function 
 ### Plotting 
 
 # Introduction
@@ -42,7 +41,11 @@ The simulation runs for as long as specified in line 65. The units for max time 
 Within the main loop, the magnetic field, magnetic torque, sun location, sun flux, and main ODE integration happens. This main loop runs once a second, until it reaches the max time give earlier. First, the magnetic field vector is calculated from IGRF12 using location and time. The function <igrffx.py> calcultes the magnetic field vector, and uses the inputted time to return the magnetic field vector in Earth Centered Inertial. With this value, the magnetic field vector is rotated to the bode frame using the most up to date quaternion, and the B Dot control law is calculated using magnetic field, angular velocity, and max magnetic moment. The B Dot control law described does uses Bang-Bang control, but could be modified for a number of different regimes in lines 86-89.  A detumble check is performed to see if the magnitude of angular velocity is less than 3 degrees per second, and if it is true, then the controller is turned off. The dynamics are propagated for a second using odeint, and the new state is recorded. From this new state, the location of sun in ECI is calculated using <sunlocate.py>, and it returns a position vector in ECI km. From this sun to earth position vector, and the earth to spacecraft position vector, the amount of sunflux on the satellites solar arrays in calculated with <sunflux.py>. This function returns power generation in watts. 
 
 # Dynamics Function
-The dynamics function called in the main loop is <spacecraftdynamics.py>. This function includes all of the equations of motion for position, velocity, attitude, and angular velocity. The inputs for this function are the inverted inertia matrix, initial state, standard gravitational parameter, time, magnetic field in ECI, max magnetic moment by the coils, and torque supplied by the control law. The dynamic functions are integrated with a scipy ODEint function : [scipy.integrate.odeint](https://docs.scipy.org/doc/scipy-1.2.1/reference/generated/scipy.integrate.odeint.html)
+The dynamics function called in the main loop is <spacecraftdynamics.py>. This function includes all of the equations of motion for position, velocity, attitude, and angular velocity. The inputs for this function are the inverted inertia matrix, initial state, standard gravitational parameter, time, magnetic field in ECI, max magnetic moment by the coils, and torque supplied by the control law. The dynamic functions are integrated with a scipy ODEint function: [scipy.integrate.odeint](https://docs.scipy.org/doc/scipy-1.2.1/reference/generated/scipy.integrate.odeint.html).
+
+# Plotting 
+
+The results of the simulation are all plotted after the main loop is finished. The orbital position in ECI is plotted with a blue sphere of radius earth for scale. The quaternions, angular velocity, power generation, torque, and magnetic field are plotted with respect to time. The plotting is all done with matplotlib, and each plotting operation has its own code section for manipulation if needed. 
 
 
 
