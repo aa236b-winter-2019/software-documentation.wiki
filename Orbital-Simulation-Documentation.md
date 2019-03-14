@@ -28,7 +28,7 @@ The software simulation takes a spacecraft in earth orbit, and simulates its pos
 
 The orbital initial conditions are described using classical orbital elements. These orbital elements are converted to position and velocity in Earth Centered Inertial. The initial position and velocity, as well as initial angular velocities and attitude (described by a quaternion), are described on lines 40-42 as displaced below. 
 
-![](         software-documentation/Images/Screen Shot 2019-03-14 at 12.53.54 PM.png       )
+![](https://raw.githubusercontent.com/aa236b-winter-2019/software-documentation/master/Images/Screen%20Shot%202019-03-14%20at%2012.53.54%20PM.png)
 
 
 
