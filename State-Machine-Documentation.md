@@ -13,7 +13,7 @@ This wiki page describes how the state machine works. It will detail the various
 # States (To Be Completed)
 
 * Detumble
-** The State Machine initializes in this state. The detumble state maintains for 60 seconds, and then switches into BatteryBeaconCheck.
+  * The State Machine initializes in this state. The detumble state maintains for 60 seconds, and then switches into BatteryBeaconCheck.
 * BatteryBeaconCheck
 * Hold
 * DeployAntenna
