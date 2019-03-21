@@ -50,7 +50,7 @@ The results of the simulation are all plotted after the main loop is finished. T
 
 # Results
 
-Here are the resulting plots from the simulation. In this specific instance, it was run with initial conditions of ![f4].  
+Here are the resulting plots from the simulation. In this specific instance, it was run with initial conditions of ![f7].  
 
 
 
