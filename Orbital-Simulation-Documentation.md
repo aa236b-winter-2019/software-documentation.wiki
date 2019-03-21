@@ -50,7 +50,9 @@ The results of the simulation are all plotted after the main loop is finished. T
 
 # Results
 
-Here are the resulting plots from the simulation. In this specific instance, it was run with initial conditions of ![f7].  
+Here are the resulting plots from the simulation. In this specific instance, it was run with initial conditions for angular velocity of ![f7].  The Orbit given is the ISS orbit, and the inital position is given by a true anomaly of 100 degrees. 
+
+![](https://raw.githubusercontent.com/aa236b-winter-2019/software-documentation/master/Images/Screen%20Shot%202019-03-21%20at%202.57.02%20PM.png)
 
 
 
