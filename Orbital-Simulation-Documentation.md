@@ -50,7 +50,7 @@ The results of the simulation are all plotted after the main loop is finished. T
 
 # Results
 
-Here are the resulting plots from the simulation. In this specific instance, it was run with initial conditions for angular velocity of ![f7].  The Orbit given is the ISS orbit, and the inital position is given by a true anomaly of 100 degrees. 
+Here are the resulting plots from the simulation. In this specific instance, it was run with initial conditions for angular velocity of ![f7].  The Orbit given is the ISS orbit, and the initial position is given by a true anomaly of 100 degrees. The spacecraft takes around 20 minutes to detumble below a threshold of 3 degrees per second, after which the magnetorquers are turned off, and angular velocities remain constant in the absence of perturbing forces. The power generation plot goes to zero during the eclipse in the orbit. 
 
 
 
@@ -76,7 +76,7 @@ Here are the resulting plots from the simulation. In this specific instance, it 
 
 ![](https://raw.githubusercontent.com/aa236b-winter-2019/software-documentation/master/Images/Screen%20Shot%202019-03-21%20at%202.57.02%20PM.png)
 
-**Sun Flux throughout Orbit:**
+**Solar Power Generation Throughout Orbit:**
 
 ![](https://raw.githubusercontent.com/aa236b-winter-2019/software-documentation/master/Images/Screen%20Shot%202019-03-21%20at%202.57.43%20PM.png)
 
