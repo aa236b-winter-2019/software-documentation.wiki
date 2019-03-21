@@ -56,27 +56,27 @@ Here are the resulting plots from the simulation. In this specific instance, it 
 
 
 
-Quaternion Dynamics:
+**Quaternion Dynamics:**
 
 ![](https://raw.githubusercontent.com/aa236b-winter-2019/software-documentation/master/Images/Screen%20Shot%202019-03-21%20at%202.57.09%20PM.png)
 
-Angular Velocities:
+**Angular Velocities:**
 
 ![](https://raw.githubusercontent.com/aa236b-winter-2019/software-documentation/master/Images/Screen%20Shot%202019-03-21%20at%202.57.16%20PM.png)
 
-Torque Applied:
+**Torque Applied:**
 
 ![](https://raw.githubusercontent.com/aa236b-winter-2019/software-documentation/master/Images/Screen%20Shot%202019-03-21%20at%202.57.25%20PM.png)
 
-Magnetic Field Over the Orbit
+**Magnetic Field Over the Orbit**
 
 ![](https://raw.githubusercontent.com/aa236b-winter-2019/software-documentation/master/Images/Screen%20Shot%202019-03-21%20at%202.57.34%20PM.png)
 
-Orbital Position:
+**Orbital Position:**
 
 ![](https://raw.githubusercontent.com/aa236b-winter-2019/software-documentation/master/Images/Screen%20Shot%202019-03-21%20at%202.57.02%20PM.png)
 
-Sun Flux
+**Sun Flux throughout Orbit:**
 
 ![](https://raw.githubusercontent.com/aa236b-winter-2019/software-documentation/master/Images/Screen%20Shot%202019-03-21%20at%202.57.43%20PM.png)
 
