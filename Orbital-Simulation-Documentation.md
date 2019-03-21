@@ -5,6 +5,7 @@
 ### Main Loop 
 ### Dynamics Function
 ### Plotting 
+### Results
 
 # Introduction
 This wiki page describes how the orbital and attitude simulator included in software simulation works. It will detail the inputs, initial conditions, methods used for solving, and plotting options. The software simulation takes a spacecraft in earth orbit, and simulates its position and attitude as it detumbles with a B dot controller. An ODE solver numerical integrates position and velocity in Earth Centered Inertial reference frame, body centered angular velocities ![f4],![f5], and ![f6], and quaternions describing rotation from ECI to body centered. The B dot controller uses magnetorquers to detumble the spacecraft to below 3 degrees per second. The main python file where the simulation is run and plotted is <b.py>. The equations of motion are solved by an ODE solver, and propagated at 1 second intervals, between which the control law and torque are calculated. 
@@ -47,10 +48,13 @@ The dynamics function called in the main loop is <spacecraftdynamics.py>. This f
 
 The results of the simulation are all plotted after the main loop is finished. The orbital position in ECI is plotted with a blue sphere of radius earth for scale. The quaternions, angular velocity, power generation, torque, and magnetic field are plotted with respect to time. The plotting is all done with matplotlib, and each plotting operation has its own code section for manipulation if needed. 
 
+# Results
 
+Here are the resulting plots from the simulation. In this specific instance, it was run with initial conditions of ![f4].  
 
 
 
 [f4]: http://chart.apis.google.com/chart?cht=tx&chl=\omega_x
 [f5]: http://chart.apis.google.com/chart?cht=tx&chl=\omega_y
 [f6]: http://chart.apis.google.com/chart?cht=tx&chl=\omega_z
+[f7]: http://chart.apis.google.com/chart?cht=tx&chl=\omega_0 = [ 15 -15 -7] deg/s
