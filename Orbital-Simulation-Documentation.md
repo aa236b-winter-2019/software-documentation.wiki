@@ -57,4 +57,4 @@ Here are the resulting plots from the simulation. In this specific instance, it 
 [f4]: http://chart.apis.google.com/chart?cht=tx&chl=\omega_x
 [f5]: http://chart.apis.google.com/chart?cht=tx&chl=\omega_y
 [f6]: http://chart.apis.google.com/chart?cht=tx&chl=\omega_z
-[f7]: http://chart.apis.google.com/chart?cht=tx&chl=\omega_0 = [ 15 -15 -7] deg/s
+[f7]: http://chart.apis.google.com/chart?cht=tx&chl=\omega_0=[15,-15,-7]deg/s
