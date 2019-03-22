@@ -1,6 +1,6 @@
 ## IGRF12
 
-IGRF 12 is the 12th generation of the International Geomagnetic Reference Field. It is included in the Matlab Aerospace Toolbox, as well as some python packages. It is a tool that takes in a location and a time, and returns a magnetic field vector. For our spacecraft in orbit, measuring the magnetic field is as simple as reading values off the magnetometers, but for our orbital simulation, we have to simulate this environment to spoof the magnetic sensor data. Because of this, we built a python IGRF function for our orbital simulation.
+IGRF 12 is the 12th generation of the International Geomagnetic Reference Field. It is included in the Matlab Aerospace Toolbox, as well as some python packages. It is a tool that takes in a location and a time, and returns a magnetic field vector. For our spacecraft in orbit, measuring the magnetic field is as simple as reading values off the magnetometers, but for our orbital simulation, we have to simulate this environment to spoof the magnetic sensor data. Because of this, we built a python IGRF function for our orbital simulation. The function written for this purpose can be found in the orbital simulation files, named <igrffx.py>.
 
 ## Packages Required
 
