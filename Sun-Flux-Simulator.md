@@ -16,4 +16,4 @@ The total flux on the satellite's solar panels is computed by taking the dot pro
 
 [[https://github.com/aa236b-winter-2019/software-documentation/blob/master/Images/1.png]]
 
-This plot shows the total flux on the satellite over a portion of an orbit while the satellite de-tumbles. It is possible to see the initial rapid variation of the flux due the tumbling of the cube, the effect of eclipse, and the slower variation after de-tumbling has reduced the angular velocity to an acceptable rate.
+This plot shows the total flux on the satellite over a portion of an orbit while the satellite de-tumbles. It is possible to see the initial rapid variation of the flux due the tumbling of the cube, the effect of eclipse, and the slower variation after de-tumbling has reduced the angular velocity to an acceptable value.
