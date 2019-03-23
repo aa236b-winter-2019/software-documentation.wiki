@@ -14,7 +14,7 @@ The magnitude of the flux is determined by assuming that the total luminosity of
 
 The total flux on the satellite's solar panels is computed by taking the dot product of the incoming light ray with the normal of each panel surface and scaling the result by the panel area. In the body frame of the satellite, where the surface normals are the unit vectors (and their opposites), this is simply equivalent to examining the components of the light vector. If the dot product is positive, it implies that the panel is facing away from the sun, and the according flux is ignored.
 
-## Plot
+## Results
 
 [[https://github.com/aa236b-winter-2019/software-documentation/blob/master/Images/1.png]]
 
